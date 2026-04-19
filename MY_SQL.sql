@@ -3,7 +3,9 @@ COUNT(*)
 FROM payment
 WHERE (amount = 0
 OR amount BETWEEN 3.99 AND 7.99)
-AND payment_date BETWEEN '2020-05-01' AND '2020-05-02'--Challenge 1
+AND payment_date BETWEEN '2020-05-01' AND '2020-05-02'
+
+--Challenge 1
 SELECT
 first_name,
 last_name,
@@ -20,7 +22,8 @@ ORDER BY amount DESC;
 SELECT DISTINCT
 district
 FROM address;
---challenge 4 DOUBT
+
+--challenge 4 DOUBT cleared
 SELECT rental_date
 FROM rental
 ORDER BY rental_date DESC
