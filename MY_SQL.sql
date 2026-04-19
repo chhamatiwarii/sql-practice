@@ -42,7 +42,7 @@ last_name
 FROM customer
 ORDER BY last_name DESC, first_name DESC;
 
---Challenge 8 doubt 
+--Challenge 8 doubt 1 is ans
 SELECT count(*)
 FROM customer
 WHERE customer_id = 100;
